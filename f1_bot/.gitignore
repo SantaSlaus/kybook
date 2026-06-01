@@ -1,0 +1,5 @@
+f1_bot/requirements.txt
+f1_bot/news.db
+f1_bot/__pycache__/
+.env
+*.pyc

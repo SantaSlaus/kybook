@@ -1,0 +1,4 @@
+aiogram==3.28.2
+feedparser==6.0.12
+python-dotenv==1.2.2
+aiohttp==3.13.5
